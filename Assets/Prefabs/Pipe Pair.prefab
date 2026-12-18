@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4188184662303795085}
   - component: {fileID: 8442605029711059127}
-  - component: {fileID: 3516552741593195854}
   m_Layer: 0
   m_Name: Pipe Pair
   m_TagString: Pipe
@@ -47,20 +46,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad90893a29118cf4f87107b6168de72e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeMove
-  moveSpeed: 3
---- !u!114 &3516552741593195854
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 389407052693646056}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad90893a29118cf4f87107b6168de72e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PipeMove
-  moveSpeed: 5
+  moveSpeed: 1
 --- !u!1 &937293028332659971
 GameObject:
   m_ObjectHideFlags: 0

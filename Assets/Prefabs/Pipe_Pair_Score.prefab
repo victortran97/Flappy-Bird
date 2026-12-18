@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7010493531207584481}
   - component: {fileID: 5408367785232183565}
-  - component: {fileID: 4513400224783339232}
   m_Layer: 0
   m_Name: Pipe_Pair_Score
   m_TagString: Pipe
@@ -49,19 +48,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeMove
   moveSpeed: 3
---- !u!114 &4513400224783339232
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3821768649305798619}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad90893a29118cf4f87107b6168de72e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PipeMove
-  moveSpeed: 5
 --- !u!1 &4676872077968890634
 GameObject:
   m_ObjectHideFlags: 0
@@ -89,8 +75,8 @@ Transform:
   m_GameObject: {fileID: 4676872077968890634}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.16, y: -4.65, z: 0}
-  m_LocalScale: {x: 1.6170952, y: 2.3620815, z: 1}
+  m_LocalPosition: {x: 0.2, y: -5.39, z: 0}
+  m_LocalScale: {x: 1.1313198, y: 2.3620815, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7010493531207584481}
@@ -164,7 +150,7 @@ GameObject:
   - component: {fileID: 848159268446952906}
   - component: {fileID: 8533362671354559715}
   - component: {fileID: 7812890684703679716}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Top Pipe
   m_TagString: Pipe
   m_Icon: {fileID: 0}
@@ -180,8 +166,8 @@ Transform:
   m_GameObject: {fileID: 6906731227055851482}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 1, w: 0}
-  m_LocalPosition: {x: 0.16694, y: 0.3544402, z: 0}
-  m_LocalScale: {x: 4.1392055, y: 2.463296, z: 0.99116}
+  m_LocalPosition: {x: 0.16694, y: -1.74, z: 0}
+  m_LocalScale: {x: 2.3, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7010493531207584481}
@@ -303,7 +289,7 @@ GameObject:
   - component: {fileID: 7746228148763633509}
   - component: {fileID: 23517348767995488}
   - component: {fileID: 1801750947715550650}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Bottom Pipe
   m_TagString: Pipe
   m_Icon: {fileID: 0}
@@ -320,7 +306,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: 0, w: -1}
   m_LocalPosition: {x: 0.16694, y: -9.76, z: 0}
-  m_LocalScale: {x: 4.1392055, y: 2.463296, z: 0.99116}
+  m_LocalScale: {x: 2.3, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7010493531207584481}

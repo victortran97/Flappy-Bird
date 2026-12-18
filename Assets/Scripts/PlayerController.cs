@@ -67,12 +67,28 @@ public class PlayerController : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        if (GameManager.isGameOver) return;
         if (collision.gameObject.CompareTag("Pipe"))
         {
             AudioManager.Instance.PlaySound(AudioManager.Instance.hitSound);
             Debug.Log("GAME OVER: PIPE");
             GameOver();
         }
+        else if (collision.gameObject.CompareTag("Base"))
+        {
+            AudioManager.Instance.PlaySound(AudioManager.Instance.hitSound);
+            Debug.Log("GAME OVER: BASE");
+            HitGround();
+        }
+    }
+
+    void HitGround()
+    {
+        GameManager.isGameOver = true;
+
+        // Stop the bird exactly where it touched the ground, with no further movement
+        rb.linearVelocity = Vector2.zero;
+        rb.simulated = false;
     }
 
     void GameOver()

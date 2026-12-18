@@ -15,7 +15,7 @@ public class PipeSpawner : MonoBehaviour
 
     void SpawnPipe()
     {
-        if (!GameManager.isGameStarted) return;
+        if (!GameManager.isGameStarted || GameManager.isGameOver) return;
         
 
         float randomY = Random.Range(minY, maxY);
