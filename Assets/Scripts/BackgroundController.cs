@@ -10,7 +10,7 @@ public class BackgroundScroller : MonoBehaviour
     private void Start()
     {
         startPos = transform.position;
-        repeatWidth = GetComponent<BoxCollider>().size.x/2;
+        repeatWidth = GetComponent<BoxCollider2D>().bounds.size.x / 2f;
         Debug.Log(repeatWidth);
         Debug.Log(startPos.x);
     }
@@ -23,8 +23,7 @@ public class BackgroundScroller : MonoBehaviour
 
         if (transform.position.x < startPos.x - repeatWidth)
         {
-            //transform.position += Vector3.right * backgroundWidth * 2f;
-            transform.position = startPos;
+            transform.position += Vector3.right * repeatWidth;
         }
     }
 }
